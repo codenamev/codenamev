@@ -7,6 +7,7 @@
 
 ## Incomplete List of Activities
 - ⚡️[feature_machine](https://github.com/codenamev/feature_machine): Feature requests, work items, and the judge pipeline, packaged as a Rails engine.</li>
+- ⚡️[Get Up Offa That Markdown](https://markdown.codenamev.com/): A live Markdown editor for the Mac. Type on the left, and watch it get down on the right.</li>
 - ⚡️[chaos_to_the_rescue](https://github.com/codenamev/chaos_to_the_rescue): Safe-by-default LLM-powered Ruby method generation and Rails error rescue suggestions.</li>
 - ⚡️[ClaudeMemory](https://github.com/codenamev/claude_memory): A ruby gem for adding long-term durable memory to Claude Code.</li>
 - ⚡️[DailyVibe.ai](https://dailyvibe.ai): Discover the emotional pulse of your world through AI-generated art, music, and news.</li>
